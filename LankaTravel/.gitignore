@@ -1,0 +1,8 @@
+/config/local.php
+/storage/logs/*
+/uploads/profiles/*
+/uploads/documents/*
+/uploads/vehicles/*
+/uploads/tickets/*
+/vendor/
+.env

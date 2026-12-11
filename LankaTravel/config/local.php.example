@@ -1,0 +1,11 @@
+<?php
+/**
+ * Copy this file to local.php for your XAMPP machine.
+ * Keep local.php private; do not upload real secrets to public repositories.
+ */
+putenv('DB_HOST=127.0.0.1');
+putenv('DB_PORT=3307'); // Your XAMPP MySQL port shown in phpMyAdmin
+putenv('DB_NAME=lankatravel_db');
+putenv('DB_USER=root');
+putenv('DB_PASS=');
+putenv('APP_ENV=development');
